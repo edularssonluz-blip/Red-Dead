@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Dead Redemption</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <!-- Logo -->
+            <a href="#home" class="logo">
+                <i class="ph ph-crosshair"></i> Red Dead Redemption
+            </a>
+
+            <!-- Menu Principal -->
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#rdr2" class="nav-link">RDR 2</a></li>
+                    <li><a href="#rdr1" class="nav-link">RDR 1</a></li>
+                    <li><a href="#personagens" class="nav-link">Personagens</a></li>
+                    <li><a href="#personagens-secundarios" class="nav-link">Elenco</a></li>
+                    <li><a href="#legado" class="nav-link">Legado</a></li>
+                </ul>
+            </nav>
+
+            <!-- Botões de ações -->
+            <div class="header-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Trocar Tema">
+                    <i class="ph ph-moon"></i>
+                </button>
+                <button class="icon-btn menu-btn" id="menu-btn" aria-label="Abrir Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Banner Rotativo Hero -->
+        <section id="home" class="hero">
+            <div id="carousel" class="carousel">
+                <!-- Slide 1 -->
+                <div class="carousel-slide active">
+                    <img src="img/red-dead-redemption-2.webp" alt="Red Dead Redemption 2" class="carousel-bg">
+                    <div class="carousel-content container">
+                        <span class="carousel-tag">Red Dead Redemption 2</span>
+                        <h1>A era de ouro<br>do Velho Oeste</h1>
+                        <p>Em 1899, o fim da era dos foras da lei se aproxima. Acompanhe Arthur Morgan e a gangue Van der Linde em sua luta pela sobrevivência.</p>
+                        <a href="#rdr2" class="btn btn-primary">Explorar RDR 2</a>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="carousel-slide">
+                    <img src="img/rdr1.jpg" alt="Red Dead Redemption 1" class="carousel-bg">
+                    <div class="carousel-content container">
+                        <span class="carousel-tag">Red Dead Redemption 1</span>
+                        <h1>Redenção em<br>terras selvagens</h1>
+                        <p>John Marston é forçado a caçar os membros de sua antiga gangue para salvar sua família. Uma jornada épica no Velho Oeste.</p>
+                        <a href="#rdr1" class="btn btn-primary">Explorar RDR 1</a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control prev" id="btn-prev">
+                <i class="ph ph-caret-left"></i>
+            </button>
+            <button class="carousel-control next" id="btn-next">
+                <i class="ph ph-caret-right"></i>
+            </button>
+        </section>
+
+        <!-- SEÇÃO: RED DEAD REDEMPTION 2 -->
+        <section id="rdr2" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Parte 1</span>
+                    <h2>Red Dead Redemption 2</h2>
+                    <p class="section-subtitle">A queda da gangue Van der Linde — 1899</p>
+                </div>
+                <div class="story-grid">
+                    <div class="story-content">
+                        <h3>O Início do Fim</h3>
+                        <p>Após um assalto malsucedido em Blackwater, a gangue Van der Linde é forçada a fugir para as montanhas Grizzlies. Sob a liderança carismática de Dutch van der Linde, eles buscam dinheiro suficiente para escapar da lei e viver em liberdade.</p>
+                        <p>Arthur Morgan, braço direito de Dutch, começa a questionar os ideais de seu mentor enquanto a pressão dos Agentes Pinkerton aumenta e a gangue se desintegra por dentro, corroída pela paranoia e ganância.</p>
+                        <div class="story-highlights">
+                            <div class="highlight-item">
+                                <i class="ph ph-calendar-blank"></i>
+                                <span>Ambientado em 1899</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="ph ph-map-pin"></i>
+                                <span>5 Estados fictícios</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="ph ph-clock"></i>
+                                <span>~60 horas de história</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="story-image">
+                        <img src="img/rdr2imagem.png"alt=Red Dead Redemption 2">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: RED DEAD REDEMPTION 1 -->
+        <section id="rdr1" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Parte 2</span>
+                    <h2>Red Dead Redemption 1</h2>
+                    <p class="section-subtitle">O preço da redenção — 1911</p>
+                </div>
+                <div class="story-grid">
+                    <div class="story-image">
+                        <img src="img/rdr1imagem.webp" alt="Red Dead Redemption 1">
+                    </div>
+                    <div class="story-content">
+                        <h3>Caçando Fantasmas do Passado</h3>
+                        <p>O governo americano sequestra a família de John Marston e o força a caçar os antigos membros da gangue Van der Linde. John deve confrontar seu passado violento enquanto viaja pelo oeste em busca de Bill Williamson, Javier Escuella e Dutch van der Linde.</p>
+                        <p>Uma jornada solitária através de três territórios distintos, culminando em um dos finais mais memoráveis e emocionantes da história dos videogames.</p>
+                        <div class="story-highlights">
+                            <div class="highlight-item">
+                                <i class="ph ph-calendar-blank"></i>
+                                <span>Ambientado em 1911</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="ph ph-map-pin"></i>
+                                <span>3 Territórios</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="ph ph-trophy"></i>
+                                <span>Jogo do Ano 2010</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: PERSONAGENS -->
+        <section id="personagens" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Protagonistas</span>
+                    <h2>Os Protagonistas da franquia</h2>
+                    <p class="section-subtitle">Os pistoleiros e foras da lei que definiram o Velho Oeste nos videogames</p>
+                </div>
+
+                <!-- John Marston -->
+                <div class="character-block">
+                    <div class="character-label">
+                        <span class="character-tag">Red Dead Redemption 1</span>
+                    </div>
+                    <div class="story-grid">
+                        <div class="story-image">
+                            <img src="img/john-marston.jpg" alt="John Marston">
+                        </div>
+                        <div class="story-content">
+                            <h3>John Marston</h3>
+                            <p>Ex-membro da gangue Van der Linde, John tentou deixar sua vida de crimes para trás e construir um lar com sua família em Becker's Creek. Mas o passado nunca o abandonou completamente.</p>
+                            <p>Forçado a trabalhar para o Bureau of Investigation em troca da liberdade de sua família, John precisa caçar seus antigos companheiros. Sua jornada é uma reflexão profunda sobre lealdade, sacrifício e redenção num mundo que estava mudando rapidamente.</p>
+                            <div class="story-highlights">
+                                <div class="highlight-item">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <span>Protagonista em 1911</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <i class="ph ph-house"></i>
+                                    <span>Família como motivação</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <i class="ph ph-skull"></i>
+                                    <span>Fim trágico e memorável</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Divisor -->
+                <div class="character-divider"></div>
+
+                <!-- Arthur Morgan -->
+                <div class="character-block">
+                    <div class="character-label">
+                        <span class="character-tag">Red Dead Redemption 2</span>
+                    </div>
+                    <div class="story-grid story-grid-reverse">
+                        <div class="story-content">
+                            <h3>Arthur Morgan</h3>
+                            <p>Criado por Dutch van der Linde desde os 14 anos, Arthur é o membro mais leal e capaz da gangue. Soldado, amigo e braço direito — ele carregou o peso da gangue por décadas sem questionar.</p>
+                            <p>Conforme a história avança, ele começa a ver as contradições nas palavras de Dutch e a questionar suas próprias escolhas. Sua jornada de autodescoberta, marcada por doença, perda e arrependimento, se torna o coração emocional de toda a saga.</p>
+                            <div class="story-highlights">
+                                <div class="highlight-item">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <span>Protagonista em 1899</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <i class="ph ph-book-open"></i>
+                                    <span>Diário pessoal único</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <i class="ph ph-heart-break"></i>
+                                    <span>Arco de redenção</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="story-image story-image-arthur">
+                            <img src="img/arthur.jpg" alt="Arthur Morgan">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: PERSONAGENS SECUNDÁRIOS -->
+        <section id="personagens-secundarios" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Elenco</span>
+                    <h2>Personagens da Saga</h2>
+                    <p class="section-subtitle">Figuras marcantes que moldaram o destino dos protagonistas</p>
+                </div>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <i class="ph ph-crown"></i>
+                        <h4>Dutch van der Linde</h4>
+                        <p>Líder carismático e visionário da gangue. Sua filosofia de liberdade esconde uma obsessão por controle que destrói tudo ao redor.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="ph ph-knife"></i>
+                        <h4>Micah Bell</h4>
+                        <p>Membro violento e impulsivo da gangue. Sua deslealdade e crueldade o tornam um dos vilões mais odiados da saga.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="ph ph-hand-coins"></i>
+                        <h4>Hosea Matthews</h4>
+                        <p>O mentor sábio e golpista veterano da gangue. Sua experiência e sabedoria eram o contrapeso necessário aos excessos de Dutch.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="ph ph-sun"></i>
+                        <h4>Sadie Adler</h4>
+                        <p>Viúva que se tornou uma das pistoleiras mais temidas do Oeste. Sua transformação é um dos arcos mais poderosos de RDR 2.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="ph ph-graduation-cap"></i>
+                        <h4>Charles Smith</h4>
+                        <p>De origem nativa americana, Charles é talvez o membro mais honrado e ético da gangue, com habilidades inigualáveis na caça e combate.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="ph ph-music-notes"></i>
+                        <h4>Lenny Summers</h4>
+                        <p>Jovem e inteligente, Lenny é um dos membros mais promissores da gangue. Sua presença traz leveza e humanidade à história sombria.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="ph ph-flask"></i>
+                        <h4>Uncle</h4>
+                        <p>Preguiçoso mas fiel, Uncle é uma presença cômica constante ao lado dos Marston. Por trás das reclamações, há um companheiro leal de longa data.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="ph ph-shield-star"></i>
+                        <h4>Bill Williamson</h4>
+                        <p>Ex-membro da gangue que virou chefe de seus próprios criminosos. John precisa caçá-lo em RDR 1 como parte de seu acordo com o governo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: LEGADO -->
+        <section id="legado" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Legado</span>
+                    <h2>O Impacto da Saga</h2>
+                    <p class="section-subtitle">Por que Red Dead Redemption é uma das maiores sagas dos videogames</p>
+                </div>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <i class="ph ph-trophy"></i>
+                        <h4>175+ Prêmios GOTY</h4>
+                        <p>RDR 2 é um dos jogos mais premiados da história dos videogames.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="ph ph-money"></i>
+                        <h4>$725 Milhões</h4>
+                        <p>Em vendas apenas no primeiro fim de semana de lançamento de RDR 2.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="ph ph-star"></i>
+                        <h4>Nota 95 no Metacritic</h4>
+                        <p>RDR 1 recebeu aclamação universal da crítica e dos jogadores.</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="ph ph-heart"></i>
+                        <h4>Comunidade Ativa</h4>
+                        <p>Milhões de fãs apaixonados pela saga até hoje ao redor do mundo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <i class="ph ph-crosshair"></i> Red Dead Saga
+                    </a>
+                    <p>Um tributo à épica saga do Velho Oeste criada pela Rockstar Games.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Jogos</h4>
+                    <ul>
+                        <li><a href="#rdr2">Red Dead Redemption 2</a></li>
+                        <li><a href="#rdr1">Red Dead Redemption 1</a></li>
+                        <li><a href="#personagens">Personagens</a></li>
+                    </ul>
+                </div>
+                <div class="footer-credits">
+                    <p>Este é um site informativo feito por fãs.</p>
+                    <p>Red Dead Redemption é uma marca registrada da Rockstar Games.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Red Dead Saga - Site informativo para fãs</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
